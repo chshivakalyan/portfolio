@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shiva Kalyan — Portfolio</title>
+<style>
+:root{--bg:#fbf7f2;--card:#fffdf9;--ink:#231f20;--mute:#6b6360;--line:#e8dfd5;--accent:#d9466f;--accent2:#7a3b8f;--dot:#e3d8cb;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0d0d0f;--card:#141416;--ink:#f5f2ee;--mute:#a39d98;--line:#2b2b2f;--accent:#ff5c8a;--accent2:#b46ad6;--dot:#222226}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0d0d0f;--card:#141416;--ink:#f5f2ee;--mute:#a39d98;--line:#2b2b2f;--accent:#ff5c8a;--accent2:#b46ad6;--dot:#222226}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;background-image:radial-gradient(var(--dot) 1px,transparent 1px);background-size:22px 22px}
+main{max-width:780px;margin:0 auto;padding:56px 22px 130px;position:relative}
+h1{font-size:clamp(2.6rem,9vw,4.2rem);line-height:1.05;margin:0;letter-spacing:-.03em}
+h1 em{color:var(--accent)}
+h2{font-size:1.9rem;margin:64px 0 18px;display:inline-block;position:relative;letter-spacing:-.02em}
+h2::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:4px;border-radius:4px;background:var(--accent);transform:rotate(-1deg)}
+.hero{display:flex;gap:24px;justify-content:space-between;align-items:flex-start}
+.sub{font-size:1.2rem;color:var(--mute);max-width:520px;margin-top:18px}
+.avatar{flex:none;width:120px;height:120px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#fff;font-size:2.4rem;font-weight:800;border:4px solid var(--card);box-shadow:0 0 0 1px var(--line)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;position:relative}
+.card p{margin:0 0 14px;color:var(--mute)}.card p:last-child{margin:0}
+.card b{color:var(--ink)}
+.grid{display:grid;gap:16px}
+.proj h3{margin:0 0 4px;font-size:1.2rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.tags span{font-size:.75rem;padding:3px 10px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}
+.proj ul{margin:0;padding-left:18px;color:var(--mute)}.proj li{margin-bottom:5px}
+.meta{font-size:.85rem;color:var(--accent);font-weight:600}
+.proj a{color:var(--accent);text-decoration:none;font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px;color:var(--mute)}
+.row b{color:var(--ink)}
+.doodle{position:absolute;pointer-events:none;opacity:.9}
+.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;gap:4px;padding:8px 10px;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 8px 30px rgba(0,0,0,.15);z-index:10}
+.dock a,.dock button{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;border:0;background:none;color:var(--ink);cursor:pointer;font-size:1.15rem;text-decoration:none}
+.dock a:hover,.dock button:hover{background:var(--line)}
+.dock svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sep{width:1px;background:var(--line);margin:6px 4px}
+footer{margin-top:60px;color:var(--mute);font-size:.9rem;text-align:center}
+@media(max-width:640px){.two{grid-template-columns:1fr}.avatar{width:84px;height:84px;font-size:1.6rem}.doodle{display:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" id="home">
+<div>
+<h1>Hi, I’m<br><em>Shiva Kalyan</em> 👋</h1>
+<p class="sub">Computer Science student focused on machine learning, building end-to-end ML systems and full-stack apps.</p>
+</div>
+<div class="avatar" aria-label="Avatar">CK</div>
+</section>
+
+<h2 id="about">About</h2>
+<div class="card">
+<svg class="doodle" style="right:-70px;top:-90px" width="150" height="130" viewBox="0 0 150 130" fill="none" stroke="var(--accent2)" stroke-width="3" stroke-linecap="round"><path d="M10 100C30 20 70 10 90 50s40 40 50-10"/><circle cx="95" cy="22" r="10"/><path d="M20 110l30-20M60 118l25-30"/></svg>
+<p>I’m a fourth-year <b>B.Tech Computer Science</b> student at Lovely Professional University with a strong focus on <b>machine learning</b>. I like taking a model all the way from raw data to a deployed, monitored service.</p>
+<p>I work mainly in <b>Python</b>, <b>C++</b> and <b>C</b>, with <b>scikit-learn</b>, <b>Pandas</b>, <b>NumPy</b> and <b>FastAPI</b>, and I’m comfortable with <b>Docker</b>, <b>Git</b> and <b>Power BI</b>. Recently I’ve also built a full-stack app with <b>Next.js</b> and <b>Supabase</b>.</p>
+<p>I’m an <b>AWS Certified Cloud Practitioner</b> and have solved <b>200+</b> problems on LeetCode and GeeksforGeeks.</p>
+</div>
+
+<h2 id="projects">Projects</h2>
+<div class="grid">
+<div class="card proj"><h3>NoshMap</h3><div class="meta">Aug 2026</div>
+<div class="tags"><span>Next.js</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span><span>Tailwind CSS</span></div>
+<ul><li>Full-stack food discovery platform: find dishes and restaurants, log meals, rate and review food, keep a public food profile.</li><li>Supabase auth, PostgreSQL with Row Level Security, and Storage for food images.</li><li>Discover search across dishes, restaurants and users, with category filters and trending food.</li></ul></div>
+
+<div class="card proj"><h3>Real-Time Fraud Detection System</h3><div class="meta">Feb 2026</div>
+<div class="tags"><span>Python</span><span>XGBoost</span><span>FastAPI</span><span>Docker</span><span>AWS EC2</span></div>
+<ul><li>Credit-card fraud model handling severe class imbalance with engineered features and weighted training.</li><li>Full ML pipeline with allow / challenge / block threshold logic.</li><li>FastAPI service in Docker on EC2 with a public REST endpoint, drift detection and a Streamlit demo (about 700 ms latency).</li></ul></div>
+
+<div class="card proj"><h3>Global Emigration Analysis Dashboard</h3><div class="meta">Nov 2025</div>
+<div class="tags"><span>Power BI</span><span>DAX</span><span>Power Query</span></div>
+<ul><li>Star-schema model with DAX measures, KPIs, maps and trend analysis.</li><li>Decomposition Tree and Key Influencers visuals for country, continent and time-based patterns.</li></ul></div>
+
+</div>
+
+<h2 id="skills">Skills</h2>
+<div class="two">
+<div class="card"><p><b>Languages</b><br>C++, Python, C</p><p><b>Frameworks</b><br>scikit-learn, Pandas, NumPy, FastAPI, Next.js</p></div>
+<div class="card"><p><b>Tools</b><br>Git, GitHub, Docker, MySQL, Excel, Power BI</p><p><b>Soft skills</b><br>Critical thinking, teamwork, adaptability</p></div>
+</div>
+
+<h2 id="education">Education &amp; Certificates</h2>
+<div class="card">
+<div class="row"><span><b>Lovely Professional University</b> · B.Tech CSE</span><span>Aug 2023 – Present</span></div>
+<div class="row"><span><b>Kendriya Vidyalaya Nalgonda</b> · Intermediate (PCM)</span><span>2022 – 2023</span></div>
+<div class="row"><span><b>AWS Certified Cloud Practitioner</b></span><span>May 2026</span></div>
+<div class="row"><span><b>Cloud Computing</b> · NPTEL, IIT Kharagpur</span><span>Apr 2025</span></div>
+<div class="row"><span><b>Computer Communications</b> · Coursera</span><span>Dec 2024</span></div>
+<div class="row"><span><b>Machine Learning with Data Science</b> · CipherSchools</span><span>Jun 2025</span></div>
+</div>
+
+<h2 id="contact">Contact</h2>
+<div class="card"><p>Open to internships and projects. Email me at <b>shivakalyan.sk7@gmail.com</b>, or find me on <a href="https://github.com/chshivakalyan/" style="color:var(--accent)">GitHub</a> and <a href="https://linkedin.com/in/chshivakalyan/" style="color:var(--accent)">LinkedIn</a>.</p></div>
+<footer>© Chovgoni Shiva Kalyan</footer>
+</main>
+
+<nav class="dock" aria-label="Navigation">
+<a href="#home" title="Home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg></a>
+<a href="#projects" title="Projects"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v18"/></svg></a>
+<a href="#skills" title="Skills"><svg viewBox="0 0 24 24"><path d="M5 8l5 4-5 4M13 17h6"/></svg></a>
+<a href="#education" title="Education"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="2.5"/><path d="M7.5 17c.8-2 2-3 4.5-3s3.7 1 4.5 3"/></svg></a>
+<i class="sep"></i>
+<a href="https://github.com/chshivakalyan/" title="GitHub" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+<a href="https://linkedin.com/in/chshivakalyan/" title="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+<a href="mailto:shivakalyan.sk7@gmail.com" title="Email"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a>
+<i class="sep"></i>
+<button id="t" title="Toggle theme"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</nav>
+<script>
+document.getElementById('t').onclick=function(){var r=document.documentElement,d=r.getAttribute('data-theme');
+var dark=d?d==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.setAttribute('data-theme',dark?'light':'dark')};
+</script>
+</body>
+</html>
